@@ -6,9 +6,8 @@ import profilePic from './asserts/profile-pic.jpg';
 import { FaGithub, FaLinkedin, FaEnvelope } from 'react-icons/fa';
 
 const roles = [
-  'Fullstack Developer',
   '3rd Year Undergraduate',
-  'DevOps and ML Enthusiast'
+  'AI/ML and Cloud Enthusiast'
 ];
 const socialLinks = [
   { icon: <FaGithub size={22} />, url: 'https://github.com/Hirushannissanka', label: 'GitHub' },
