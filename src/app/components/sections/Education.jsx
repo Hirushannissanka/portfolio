@@ -23,41 +23,6 @@ const Education = () => {
   const educationData = [
     {
       id: 1,
-      title: "G.C.E Ordinary Level",
-      institute: "Wadduwa Central College",
-      period: "2019",
-      description: "Successfully completed G.C.E Ordinary Level examination.",
-      achievement: "6A's, 2B's and 1C",
-      tags: ["O/L", "School Education"],
-      icon: <School />,
-      status: "Completed"
-    },
-    {
-      id: 2,
-      title: "G.C.E Advanced Level",
-      institute: "Taxila Central College",
-      period: "2022",
-      description:
-        "Completed Advanced Level in the Technology Stream with outstanding academic performance.",
-      achievement: "District Rank 1 • Island Rank 9",
-      tags: ["A/L", "Technology Stream"],
-      icon: <School/>,
-      status: "Completed"
-    },
-    {
-      id: 3,
-      title: "ICM",
-      institute: "Institute of Computer Engineering Technology",
-      period: "2023",
-      description:
-        "Completed the Institute of Computer Engineering Technology course with distinction.",
-      achievement: "Completed with Distinction",
-      tags: ["Computing", "Technology"],
-      icon: <School />,
-      status: "Completed"
-    },
-    {
-      id: 4,
       title: "Bachelor of Information Communication Technology",
       institute: "University of Sri Jayewardenepura",
       period: "2024 - Present",
@@ -71,7 +36,44 @@ const Education = () => {
       ],
       icon: <School />,
       status: "Currently Studying"
+    },
+    {
+      id: 2,
+      title: "ICM",
+      institute: "Institute of Computer Engineering Technology",
+      period: "2023",
+      description:
+        "Completed the Institute of Computer Engineering Technology course with distinction.",
+      achievement: "Completed with Distinction",
+      tags: ["Computing", "Technology"],
+      icon: <School />,
+      status: "Completed"
+    },
+    {
+      id: 3,
+      title: "G.C.E Advanced Level",
+      institute: "Taxila Central College",
+      period: "2022",
+      description:
+        "Completed Advanced Level in the Technology Stream with outstanding academic performance.",
+      achievement: "District Rank 1 • Island Rank 9",
+      tags: ["A/L", "Technology Stream"],
+      icon: <School/>,
+      status: "Completed"
+    },
+    {
+      id: 4,
+      title: "G.C.E Ordinary Level",
+      institute: "Wadduwa Central College",
+      period: "2019",
+      description: "Successfully completed G.C.E Ordinary Level examination.",
+      achievement: "6A's, 2B's and 1C",
+      tags: ["O/L", "School Education"],
+      icon: <School />,
+      status: "Completed"
     }
+    
+    
   ];
 
   return (
