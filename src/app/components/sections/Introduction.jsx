@@ -153,8 +153,8 @@ const Introduction = () => {
               mt: 1
             }}
           >
-            I am a 3rd-year undergraduate and aspiring Fullstack Developer with a strong interest in DevOps and Machine Learning. 
-            I love learning new technologies, solving challenging problems, and developing projects that make an impact.
+            I'm an ICT undergraduate at the University of Sri Jayewardenepura with a strong passion for Artificial Intelligence, Machine Learning, and Cloud Computing.I enjoy building intelligent applications, exploring emerging technologies, 
+            and transforming ideas into practical software solutions. My experience spans machine learning, deep learning, full-stack development, and cloud technologies.
           </Typography>
            {/* Social Links */}
           <Stack
